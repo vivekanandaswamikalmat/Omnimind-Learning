@@ -1,0 +1,6 @@
+# Private documents and the text extracted from them
+*.pdf
+chroma_db_rag/
+
+venv/
+.DS_Store
